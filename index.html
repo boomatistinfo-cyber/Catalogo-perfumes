@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMERICANSHOPCREW | Perfumes Originales</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --luxury-black: #000000;
+            --luxury-white: #ffffff;
+            --luxury-gold: #f0d478;
+            --luxury-dark-gold: #fcd36a;
+            --luxury-gray: #2C2C2C;
+            --luxury-light-gray: #f8f8f8;
+            --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--luxury-white);
+            color: var(--luxury-black);
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            line-height: 1.2;
+        }
+
+        .elegant-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 500;
+        }
+
+        .gold-text {
+            color: var(--luxury-gold);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        /* Navegación estilo Lujo */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 20px 0;
+            transition: var(--transition);
+            background-color: var(--luxury-black);
+            color: var(--luxury-white);
+        }
+
+        nav.scrolled {
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            font-size: 24px;
+            color: var(--luxury-white);
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: var(--luxury-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 30px;
+        }
+
+        .nav-links a {
+            color: var(--luxury-white);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--luxury-gold);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover {
+            color: var(--luxury-gold);
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .nav-icon {
+            font-size: 18px;
+            color: var(--luxury-white);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+
+        .nav-icon:hover {
+            color: var(--luxury-gold);
+        }
+
+        .menu-toggle {
+            display: none;
+            cursor: pointer;
+        }
+
+        /* Hero Section estilo Perfumería */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(135deg, var(--luxury-black) 0%, var(--luxury-gray) 100%);
+            color: var(--luxury-white);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            line-height: 1.1;
+            font-weight: 400;
+        }
+
+        .hero h2 {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+            color: var(--luxury-gold);
+            letter-spacing: 2px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background-color: var(--luxury-gold);
+            color: var(--luxury-black);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 1px;
+            transition: var(--transition);
+            border: 1px solid var(--luxury-gold);
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--luxury-gold);
+            transform: translateY(-3px);
+        }
+
+        .btn-whatsapp {
+            background-color: transparent;
+            color: var(--luxury-white);
+            border-color: var(--luxury-white);
+            margin-left: 15px;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: var(--luxury-white);
+            color: var(--luxury-black);
+        }
+
+        .hero-image {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 50%;
+            height: 80%;
+            background: url('https://images.unsplash.com/photo-1547887537-6158d64c35b3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80') no-repeat center center;
+            background-size: cover;
+            opacity: 0.8;
+        }
+
+        /* Sección Calidad */
+        .quality {
+            background-color: var(--luxury-white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .section-title h2 {
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            font-weight: 400;
+        }
+
+        .section-title p {
+            font-size: 1.1rem;
+            color: var(--luxury-gray);
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .quality-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .quality-card {
+            text-align: center;
+            padding: 50px 30px;
+            transition: var(--transition);
+            background-color: var(--luxury-light-gray);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .quality-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+            border-color: var(--luxury-gold);
+        }
+
+        .quality-icon {
+            font-size: 40px;
+            margin-bottom: 25px;
+            color: var(--luxury-gold);
+        }
+
+        .quality-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+        }
+
+        .quality-card p {
+            color: var(--luxury-gray);
+            font-size: 0.95rem;
+        }
+
+        /* Sección Marcas */
+        .brands {
+            background-color: var(--luxury-light-gray);
+            padding: 100px 0;
+        }
+
+        .brands-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .brand-card {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--luxury-white);
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .brand-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .brand-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.2rem;
+            color: var(--luxury-black);
+            margin-top: 15px;
+        }
+
+        .brand-category {
+            font-size: 0.8rem;
+            color: var(--luxury-gray);
+            margin-top: 5px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Sección Mayoristas */
+        .wholesale {
+            background-color: var(--luxury-white);
+        }
+
+        .wholesale-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .wholesale-card {
+            margin-bottom: 50px;
+            padding: 50px;
+            background-color: var(--luxury-light-gray);
+            border-left: 4px solid var(--luxury-gold);
+        }
+
+        .wholesale-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            color: var(--luxury-black);
+            font-weight: 500;
+        }
+
+        .wholesale-card p {
+            color: var(--luxury-gray);
+            margin-bottom: 15px;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 50px;
+            position: relative;
+        }
+
+        .process-steps:before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--luxury-gold), transparent);
+            z-index: 1;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+        }
+
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background-color: var(--luxury-white);
+            color: var(--luxury-black);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-weight: 600;
+            font-size: 1.5rem;
+            transition: var(--transition);
+            border: 2px solid var(--luxury-gold);
+        }
+
+        .step:hover .step-number {
+            background-color: var(--luxury-gold);
+            color: var(--luxury-white);
+            transform: scale(1.1);
+        }
+
+        .step p {
+            font-size: 0.9rem;
+            color: var(--luxury-gray);
+            max-width: 150px;
+            margin: 0 auto;
+        }
+
+        /* Sección Catálogo */
+        .catalog {
+            background-color: var(--luxury-light-gray);
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .catalog-category {
+            background-color: var(--luxury-white);
+            padding: 40px 30px;
+            text-align: center;
+            transition: var(--transition);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .catalog-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .category-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+
+        .category-title {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--luxury-black);
+            font-family: 'Playfair Display', serif;
+        }
+
+        .category-brands {
+            font-weight: 500;
+            margin-bottom: 15px;
+            color: var(--luxury-gray);
+        }
+
+        .category-price {
+            font-weight: 600;
+            color: var(--luxury-black);
+            font-size: 1.2rem;
+            margin-top: 20px;
+        }
+
+        .presentations {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--luxury-gray);
+        }
+
+        /* Sección CTA */
+        .cta {
+            background: linear-gradient(135deg, var(--luxury-black) 0%, var(--luxury-gray) 100%);
+            color: var(--luxury-white);
+            text-align: center;
+            padding: 120px 0;
+            position: relative;
+        }
+
+        .cta:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('https://images.unsplash.com/photo-1590736968-fc5c5db9b2f3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80') no-repeat center center;
+            background-size: cover;
+            opacity: 0.1;
+        }
+
+        .cta-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta h2 {
+            font-size: 3rem;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .cta p {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .cta .btn {
+            background-color: var(--luxury-gold);
+            color: var(--luxury-black);
+            border-color: var(--luxury-gold);
+        }
+
+        .cta .btn:hover {
+            background-color: transparent;
+            color: var(--luxury-gold);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--luxury-black);
+            color: var(--luxury-white);
+            padding: 80px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-section h3 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            letter-spacing: 0.5px;
+            font-weight: 500;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-section p, .footer-section a {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 10px;
+            display: block;
+            text-decoration: none;
+            transition: var(--transition);
+            font-size: 0.9rem;
+        }
+
+        .footer-section a:hover {
+            color: var(--luxury-gold);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--luxury-gold);
+            transform: translateY(-5px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.8rem;
+        }
+
+        /* Animaciones */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: var(--transition);
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .menu-toggle {
+                display: block;
+            }
+            
+            .hero-image {
+                width: 40%;
+            }
+            
+            .mobile-menu {
+                position: fixed;
+                top: 0;
+                right: -100%;
+                width: 280px;
+                height: 100vh;
+                background-color: var(--luxury-black);
+                z-index: 1002;
+                transition: var(--transition);
+                padding: 100px 30px 30px;
+                box-shadow: -5px 0 20px rgba(0, 0, 0, 0.3);
+            }
+            
+            .mobile-menu.active {
+                right: 0;
+            }
+            
+            .mobile-links {
+                list-style: none;
+            }
+            
+            .mobile-links li {
+                margin-bottom: 20px;
+            }
+            
+            .mobile-links a {
+                color: var(--luxury-white);
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: 500;
+                display: block;
+                padding: 10px 0;
+                border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+                transition: var(--transition);
+            }
+            
+            .mobile-links a:hover {
+                color: var(--luxury-gold);
+            }
+            
+            .close-menu {
+                position: absolute;
+                top: 30px;
+                right: 30px;
+                font-size: 24px;
+                color: var(--luxury-white);
+                cursor: pointer;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                text-align: center;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero h2 {
+                font-size: 1.1rem;
+            }
+            
+            .hero-image {
+                display: none;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .btn-container {
+                display: flex;
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .btn {
+                margin: 0;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                gap: 40px;
+            }
+            
+            .process-steps:before {
+                display: none;
+            }
+            
+            .cta h2 {
+                font-size: 2.2rem;
+            }
+            
+            .brands-container {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navegación -->
+    <nav id="navbar">
+        <div class="container nav-container">
+            <div class="logo">AMERICAN <span>SHOP CREW</span></div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#calidad">Calidad</a></li>
+                <li><a href="#marcas">Marcas</a></li>
+                <li><a href="#mayoristas">Mayoristas</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="https://wa.me/17864676442" class="nav-icon" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <div class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+   
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="elegant-title">Perfumes Originales <span class="gold-text">Importados</span></h1>
+                <h2>Desde EE.UU. a Colombia</h2>
+                <p>Distribuimos fragancias 100% originales de las mejores marcas internacionales, con garantía, precios mayoristas y entrega inmediata en Medellín.</p>
+                <p class="tagline">"Perfumes auténticos, elegantes y duraderos — importados directamente desde EE.UU."</p>
+                <div class="btn-container">
+                    <a href="#contacto" class="btn">Contactar Ahora</a>
+                    <a href="https://wa.me/17864676442?text=Hola,%20estoy%20interesado%20en%20sus%20perfumes%20originales" class="btn btn-whatsapp" target="_blank">
+                        <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-image"></div>
+    </section>
+
+    <!-- Sección Calidad -->
+    <section id="calidad" class="quality">
+        <div class="container">
+            <div class="section-title">
+                <h2>Calidad <span class="gold-text">Garantizada</span></h2>
+                <p>Conoce por qué nuestros perfumes son 100% originales</p>
+            </div>
+            <div class="quality-grid">
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>Perfumes Originales y Sellados</h3>
+                    <p>Todos los perfumes provienen de distribuidores oficiales y tiendas certificadas en EE.UU. Incluyen su caja original y número de lote verificable.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Calidad y Presentación Premium</h3>
+                    <p>Perfumes nuevos, sin uso ni testeo. Sellados, en empaque original con códigos visibles. No manejamos réplicas, imitaciones ni perfumes de segunda.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-check-double"></i>
+                    </div>
+                    <h3>Control de Autenticidad</h3>
+                    <p>Caja y frasco originales, código de lote verificable, sello de fábrica intacto, fecha vigente y fragancia estable.</p>
+                </div>
+                <div class="quality-card fade-in">
+                    <div class="quality-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Garantía y Confianza</h3>
+                    <p>Garantía total de autenticidad. Opción de cambio por daños de transporte o defectos de fábrica.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Marcas -->
+    <section id="marcas" class="brands">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nuestras <span class="gold-text">Marcas</span></h2>
+                <p>Trabajamos con las mejores marcas internacionales de perfumería</p>
+            </div>
+            <div class="brands-container">
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Dior</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Chanel</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Carolina Herrera</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Yves Saint Laurent</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Versace</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Paco Rabanne</div>
+                    <div class="brand-category">Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Jean Paul Gaultier</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Montblanc</div>
+                    <div class="brand-category">Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Givenchy</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Burberry</div>
+                    <div class="brand-category">Femenino & Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Hugo Boss</div>
+                    <div class="brand-category">Masculino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Valentino</div>
+                    <div class="brand-category">Femenino</div>
+                </div>
+                <div class="brand-card fade-in">
+                    <div class="brand-name">Lancôme</div>
+                    <div class="brand-category">Femenino</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Mayoristas -->
+    <section id="mayoristas" class="wholesale">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mayoristas, <span class="gold-text">Envíos y Pedidos</span></h2>
+                <p>Cómo hacer parte de nuestro sistema mayorista de perfumes</p>
+            </div>
+            <div class="wholesale-content">
+                <div class="wholesale-card fade-in">
+                    <h3>¿Qué es ser mayorista?</h3>
+                    <p>Compras desde <strong>12 unidades en adelante</strong>. Accedes a precios preferenciales, prioridad de stock y soporte en surtido. Puedes combinar diferentes marcas y tamaños en tu pedido.</p>
+                </div>
+                
+                <div class="wholesale-card fade-in">
+                    <h3>Envíos y entregas</h3>
+                    <p>Entrega inmediata en Medellín. Envíos a toda Colombia mediante Servientrega, Envia o DHL. Empaque seguro y protegido para evitar daños.</p>
+                </div>
+
+                <h3 style="margin-top: 50px; margin-bottom: 30px; text-align: center; font-size: 1.5rem;">Cómo hacer tu pedido</h3>
+                <div class="process-steps">
+                    <div class="step fade-in">
+                        <div class="step-number">1</div>
+                        <p>Revisa los catálogos de marcas disponibles.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">2</div>
+                        <p>Elige las referencias o envía fotos del perfume deseado.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">3</div>
+                        <p>Indica las unidades (mínimo 12).</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">4</div>
+                        <p>Recibe tu cotización y confirma el pedido.</p>
+                    </div>
+                    <div class="step fade-in">
+                        <div class="step-number">5</div>
+                        <p>Realiza el pago y recibe tu guía de envío.</p>
+                    </div>
+                </div>
+                
+                <div class="wholesale-card fade-in" style="margin-top: 50px;">
+                    <h3>Formas de pago</h3>
+                    <p>Transferencias a Bancolombia o Nequi. Pagos en efectivo (Medellín). Pagos en pesos colombianos o dólares.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Catálogo -->
+    <section id="catalogo" class="catalog">
+        <div class="container">
+            <div class="section-title">
+                <h2>Catálogo de <span class="gold-text">Fragancias</span></h2>
+                <p>Perfumes Originales de Marcas Premium 🇺🇸 — Venta Mayorista</p>
+            </div>
+            <div class="catalog-grid">
+                <div class="catalog-category fade-in">
+                    <div class="category-icon">💎</div>
+                    <h3 class="category-title">Marcas Femeninas</h3>
+                    <div class="category-brands">Dior, Chanel, Carolina Herrera, Lancôme, Valentino, YSL</div>
+                    <div class="category-price">Desde $280.000 hasta $580.000 COP por unidad</div>
+                    <div class="presentations">50ml · 75ml · 100ml · EdP / EdT</div>
+                </div>
+                
+                <div class="catalog-category fade-in">
+                    <div class="category-icon">🖤</div>
+                    <h3 class="category-title">Marcas Masculinas</h3>
+                    <div class="category-brands">Versace, Hugo Boss, Montblanc, Givenchy, Paco Rabanne, JPG</div>
+                    <div class="category-price">Desde $260.000 hasta $550.000 COP por unidad</div>
+                    <div class="presentations">50ml · 75ml · 100ml · EdP / EdT</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;">
+                <p>"Todos nuestros perfumes son 100% originales, sellados y con código de autenticidad. Compra segura, envío rápido y asesoría personalizada para mayoristas."</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección CTA -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>¿Listo para Comenzar?</h2>
+                <p>Contáctanos hoy mismo y descubre por qué somos el proveedor preferido de perfumes originales importados en Colombia.</p>
+                <a href="https://wa.me/17864676442?text=Hola,%20estoy%20interesado%20en%20sus%20perfumes%20originales" class="btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>AMERICAN SHOP CREW</h3>
+                    <p>Perfumes auténticos, elegantes y duraderos — importados directamente desde EE.UU.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/17864676442" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-phone"></i> WhatsApp: +1 786 467 6442</p>
+                    <p><i class="fas fa-envelope"></i> Email: info@americanshopcrew.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Medellín, Colombia</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <a href="#inicio">Inicio</a>
+                    <a href="#calidad">Calidad</a>
+                    <a href="#marcas">Marcas</a>
+                    <a href="#mayoristas">Mayoristas</a>
+                    <a href="#catalogo">Catálogo</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 AMERICAN SHOP CREW. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Efecto de navegación al hacer scroll
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Animación de elementos al hacer scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = function() {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.classList.add('visible');
+                }
+            });
+        };
+        
+        window.addEventListener('scroll', fadeInOnScroll);
+        fadeInOnScroll();
+
+        // Menú móvil
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const closeMenu = document.getElementById('closeMenu');
+
+        menuToggle.addEventListener('click', function() {
+            mobileMenu.classList.add('active');
+        });
+
+        closeMenu.addEventListener('click', function() {
+            mobileMenu.classList.remove('active');
+        });
+
+        // Smooth scrolling para enlaces de navegación
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Cerrar menú móvil si está abierto
+                    mobileMenu.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
